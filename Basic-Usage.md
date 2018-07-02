@@ -7,7 +7,7 @@ const Web3 = require('web3') // or web3-eth
 const CasperApi = require('casperapi')
 ```
 
-Create web3 instance and connect it to casper test network() via http
+Create web3 instance and connect it to casper test network via http
 ```js
 const web3 = new Web3('http://94.130.182.144:8775')
 ```
