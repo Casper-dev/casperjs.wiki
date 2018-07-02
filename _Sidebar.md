@@ -1,15 +1,15 @@
 * Installation
-  * [Node](/wiki/installation-node)
-  * [Browser](/wiki/installation-browser)
+  * [Node](/Casper-dev/casperjs/wiki/installing-for-nodejs)
+  * [Browser](/Casper-dev/casperjs/wiki/installing-for-browser-usage)
 * Getting started
-  * [Basic usage](/wiki/basic-usage)
+  * [Basic usage](/Casper-dev/casperjs/wiki/basic-usage)
 * API
-  * [Constructor](/wiki/api-constructor)
-  * [CasperPromise & Events](/wiki/api-events)
-  * [`casper.save`](/wiki/api-save)
-  * [`casper.getFile`](/wiki/api-get-file)
-  * [`casper.getLink`](/wiki/api-get-link)
-  * [`casper.delte`](/wiki/api-delete)
+  * [Constructor](/Casper-dev/casperjs/wiki/api-constructor)
+  * [CasperPromise & Events](/Casper-dev/casperjs/wiki/CasperPromise-&-Events)
+  * [`casper.save`](/Casper-dev/casperjs/wiki/api-save)
+  * [`casper.getFile`](/Casper-dev/casperjs/wiki/api-get-file)
+  * [`casper.getLink`](/Casper-dev/casperjs/wiki/api-get-link)
+  * [`casper.delte`](/Casper-dev/casperjs/wiki/api-delete)
 * [Examples](wiki/examples)
 * Other
-  * [Web3 installation issues & fixes](/wiki/web3-installation)
+  * [Web3 installation issues & fixes](/Casper-dev/casperjs/wiki/web3-installation)
