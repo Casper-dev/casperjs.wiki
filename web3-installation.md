@@ -17,8 +17,12 @@ Make sure you have git, gcc and python installed
 #### 2 
 There is an issue with npm not passing sudo rights to postinstall script.
 Try installing using yarn.
-`npm i -g yarn`
-`sudo yarn add web3`
+```bash
+npm i -g yarn
+```
+```
+sudo yarn add web3
+```
 
 ### Other issues.
 If that didn't help check out https://github.com/ethereum/web3.js/issues/950.<br/>
