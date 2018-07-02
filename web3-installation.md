@@ -3,7 +3,7 @@ This guide is assuming that you have tried to `npm install web3` and it didn't w
 ---
 
 Most of the time this is device-specific issue, due to web3 using c++ and python to build itself in postinstall time.
-If you have trouble with EACCESS even with sudo it's #2 in 
+If you have trouble with EACCESS even with sudo it's #2 in unix section.
 
 ### Windows
 Install https://www.npmjs.com/package/windows-build-tools and try again
