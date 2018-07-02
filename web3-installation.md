@@ -2,7 +2,8 @@ This guide is assuming that you have tried to `npm install web3` and it didn't w
 
 ---
 
-Most of the time this is device-specific issue, due to web3 using c++ and python to build itself in postinstall time
+Most of the time this is device-specific issue, due to web3 using c++ and python to build itself in postinstall time.
+If you have trouble with EACCESS even with sudo it's #2 in 
 
 ### Windows
 Install https://www.npmjs.com/package/windows-build-tools and try again
@@ -10,10 +11,10 @@ Install https://www.npmjs.com/package/windows-build-tools and try again
 > It will need admin rights and might take a while to install
 
 
-### MacOS \ Linux
+### UNIX
 1. Make sure you have git, gcc and python installed
 2. Try installing using `npm i -g yarn` `sudo yarn add web3` , there is an issue with npm not passing sudo rights to postinstall script.
- 
-If that didn't help check out https://github.com/ethereum/web3.js/issues/950.
 
+### Other issues.
+If that didn't help check out https://github.com/ethereum/web3.js/issues/950.<br/>
 Or mail us `sdk@casperproject.io`.
