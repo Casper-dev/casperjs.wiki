@@ -14,7 +14,7 @@ Overwrites the file if uuid was passed.
 2. `String` — uuid returned by previous save. 
 
 #### Returns
-`CasperPromise` that resolves with file's uuid. <br />
+`CasperPromise` that resolves with file's uuid as a `String`. <br />
 See [CasperPromise & Events](/Casper-dev/casperjs/wiki/CasperPromise-&-Events) for more detailed explanation on `.on` and `CasperPromise`.
 
 #### Example
