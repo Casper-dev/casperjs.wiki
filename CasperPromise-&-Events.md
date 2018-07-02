@@ -3,7 +3,7 @@
 - [progress](#progress)
 - [sc-connected](#sc-connected)
 - [node-found](#node-found)
-- [Usage & Caveats](#usage-&-caveats)
+- [Usage & Caveats](#usage--caveats)
 
 #### CasperPromise
 Casper extends native JS [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises) with an event system, to keep things simple for simple use cases and support new language features like async\await.
