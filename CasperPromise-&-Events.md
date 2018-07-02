@@ -6,8 +6,13 @@
 - [Usage & Caveats](#usage--caveats)
 
 #### CasperPromise
-Methods of casperapi instance return a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises) extended with an event system, to keep things simple for most use cases and support new language features like async\await.
-Events are mostly useful for tracking progress.
+Methods of casperapi instance return a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises) extended with an event system, to keep things simple for most use cases and support new language features like async\await. <br />
+Events are mostly useful for tracking progress. They can be used like 
+```js
+casper.getFile(uuid)
+      .on('progress', done => console.log('download progress', done))
+
+```
 
 #### progress
 ##### Description
@@ -21,6 +26,7 @@ This event is only available for `casper.save` and `casper.getFile`.
 ```js
 casper.getFile(uuid)
       .on('progress', done => console.log('download progress', done))
+      .then(data => { /* do something with the downloaded file */ })
 ```
 
 #### sc-connected
