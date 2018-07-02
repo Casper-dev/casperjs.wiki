@@ -1,7 +1,7 @@
 ```js
 casper.getLink(uuid)
 ```
-Created temporary link to file's content.
+Creates a temporary url that can be used to access file's contents.
 
 #### Parameters
 1. `String` — uuid returned by `casper.save`. 
