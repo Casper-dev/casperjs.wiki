@@ -1,5 +1,3 @@
-# Installing web3 `1.*.*`
-
 This guide is assuming that you have tried to `npm install web3` and it didn't work
 
 ---
