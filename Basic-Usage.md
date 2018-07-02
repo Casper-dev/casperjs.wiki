@@ -1,5 +1,4 @@
-### Basic usage
-> This guide would have examples in node js. If you are planning to use casperapi directly form the browser, please read the [readme of this example][playground-example] afterwards. Even though api is almost identical there are some browser specific types and behaviour.
+> This guide has examples for node js. If you are planning to use casperapi directly form the browser, please read the [readme of this example][playground-example] afterwards. Even though api is almost identical there are some browser specific types and behaviour.
 
 
 Import web3 and Casper libriraies
