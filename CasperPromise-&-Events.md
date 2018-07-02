@@ -1,6 +1,21 @@
 Casper extends native JS [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises) with an event system, to keep things simple for simple use cases and support new language features like async\await.
 Events are mostly useful for tracking progress.
 
+#### Table of contentes
+- [progress](#progress)
+  * [Description](#description)
+  * [Callback args](#callback-args)
+  * [Example](#example)
+- [sc-connected](#sc-connected)
+  * [Description](#description-1)
+  * [Callback args](#callback-args-1)
+  * [Example](#example-1)
+- [node-found](#node-found)
+  * [Description](#description-2)
+  * [Callback args](#callback-args-2)
+  * [Example](#example-2)
+- [Usage & Caveats](#usage---caveats)
+
 #### progress
 ##### Description
 Fires each time chunk of data was uploaded \ downloaded. <br />
@@ -43,7 +58,7 @@ casper.save(new Buffer.from('something'))
       .on('node-found', ip => console.log('uploading to', ip))
 ```
 
-#### Caveats
+#### Usage & Caveats
 Events can be chained, but `.on` should be called on initial promise.
 ```js
 // this works
