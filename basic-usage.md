@@ -1,5 +1,5 @@
 ### Basic usage
-> This docs would have examples in node js if you are planning to use casperapi directly form the browser, please read the [readme of this example][playground-example] afterwards. Even though api is almost identical there are some browser specific types and behaviour.
+> This guide would have examples in node js. If you are planning to use casperapi directly form the browser, please read the [readme of this example][playground-example] afterwards. Even though api is almost identical there are some browser specific types and behaviour.
 
 
 Import web3 and Casper libriraies
@@ -37,6 +37,6 @@ You'll use it to fetch, modifiy and delete the file.
 
 Then we use [`casper.getFile`](#casper.getFile) that fetches the file as [`Buffer`][node-buffer] and returns it.
 
-[playground-example]: 'examples/browser-playground'
+[playground-example]: (/Casper-dev/casperjs/wiki/examples)
 [using-promises]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises
 [node-buffer]: https://nodejs.org/docs/latest-v9.x/api/buffer.html
