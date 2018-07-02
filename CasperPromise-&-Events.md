@@ -6,7 +6,7 @@
 - [Usage & Caveats](#usage--caveats)
 
 #### CasperPromise
-Casper extends native JS [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises) with an event system, to keep things simple for simple use cases and support new language features like async\await.
+Methods of casperapi instance return a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises) extended with an event system, to keep things simple for simple use cases and support new language features like async\await.
 Events are mostly useful for tracking progress.
 
 #### progress
