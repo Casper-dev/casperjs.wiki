@@ -26,4 +26,4 @@ sudo yarn add web3
 
 ### Other issues.
 If that didn't help check out https://github.com/ethereum/web3.js/issues/950.<br/>
-Or mail us `sdk@casperproject.io`.
+Or mail us `alyona@casperproject.io`.
