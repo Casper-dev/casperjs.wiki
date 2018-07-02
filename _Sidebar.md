@@ -4,7 +4,7 @@
 * Getting started
   * [Basic usage](/Casper-dev/casperjs/wiki/basic-usage)
 * API
-  * [Constructor](/Casper-dev/casperjs/wiki/constructor)
+  * [Constructor](/Casper-dev/casperjs/wiki/CasperApi-Constructor)
   * [CasperPromise & Events](/Casper-dev/casperjs/wiki/CasperPromise-&-Events)
   * [`casper.save`](/Casper-dev/casperjs/wiki/casper.save)
   * [`casper.getFile`](/Casper-dev/casperjs/wiki/casper.getFile)
