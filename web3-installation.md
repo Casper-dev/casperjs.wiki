@@ -14,5 +14,6 @@ Install https://www.npmjs.com/package/windows-build-tools and try again
 1. Make sure you have git, gcc and python installed
 2. Try installing using `npm i -g yarn` `sudo yarn add web3` , there is an issue with npm not passing sudo rights to postinstall script.
  
-If that didn't help check out https://github.com/ethereum/web3.js/issues/950
+If that didn't help check out https://github.com/ethereum/web3.js/issues/950.
+
 Or mail us `sdk@casperproject.io`.
