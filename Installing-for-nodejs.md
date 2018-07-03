@@ -3,9 +3,9 @@ Casper API requires nodejs version `v6.10 - v9.*` stable (read [this guide](http
 
 #### 2. Install web3 in your project
 ```
-npm install web3@^1.*.*
+npm install web3
 ```
-We've colleced [solutions for common issues with installing web3](/Casper-dev/casperjs/wiki/web3-installation). This might help if `npm install web3@^1.*.*` didn't work.
+We've colleced [solutions for common issues with installing web3](/Casper-dev/casperjs/wiki/web3-installation). This might help if `npm install web3` didn't work.
 
 #### 3. Install casperapi
 ```
