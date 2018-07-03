@@ -13,4 +13,5 @@ npm install casperapi
 ```
 
 ### Drop-in usage
-Copy /dist/casper.min.js it's a UMD build. Module name: `casperapi`. You'll have to provide Web3@^1.*.* by yourself.
+Copy /dist/casper.min.js it's a UMD build. Module name: `casperapi`. You'll have to provide Web3 v1 by yourself.
+> Note, most CDNs serve web3 v0.20
