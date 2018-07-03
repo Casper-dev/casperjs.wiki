@@ -1,5 +1,5 @@
 #### 1. Install Nodejs
-Casper API requires nodejs version `v6.10 - v9.*` stable (read [this guide][install-node] if this is your first time installing nodejs)
+Casper API requires nodejs version `v6.10 - v9.*` stable (read [this guide](https://nodejs.org/en/download/package-manager/) if this is your first time installing nodejs)
 
 #### 2. Install web3 in your project
 ```
