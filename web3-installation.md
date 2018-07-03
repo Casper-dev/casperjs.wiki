@@ -6,10 +6,18 @@ Most of the time this is device-specific issue, due to web3 using c++ and python
 If you have trouble with EACCES even with sudo it's #2 in UNIX section.
 
 ### Windows
+#### 1
 Install https://www.npmjs.com/package/windows-build-tools and try again
 
 > It will need admin rights and might take a while to install
-
+#### 2
+If you are getting `ENIVAL invalid argument read` consider using yarn.
+```bash
+npm i -g yarn
+```
+```
+yarn add web3
+```
 
 ### UNIX
 #### 1
