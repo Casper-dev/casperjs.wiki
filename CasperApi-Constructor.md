@@ -15,14 +15,14 @@ CasperApi(blockchainProvider [, options])
 #### Parameters
 1. `Object` — Blockchain provider, for ethereum this would be `web3` or `web3-eth` (:hammer: neo coming soon). <br />
 2. `Object` — Options object.
-
-##### blockchain
+##### Options
+#####$ blockchain
 Which blockchain to use, currently only eth is supported.
 
 *type*:    `String` <br />
 *default*: `'eth'`
 
-##### mode
+#####$ mode
 `'development'`mode runs on the test nodes in casper test network. This works a bit faster and we could pull up some logs if you'll need it. <br />
 `'production'` mode will make request to production smart contract and store data on real provider nodes. (this will be happen on testnet before alpha version is launched)
 
