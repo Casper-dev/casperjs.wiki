@@ -1,4 +1,4 @@
-* [Casper API JS SDK](/Casper-dev/casperjs/wiki/installing-for-nodejs)
+* [Casper API JS SDK](/Casper-dev/casperjs/wiki/)
   * [Setup: Node](/Casper-dev/casperjs/wiki/installing-for-nodejs)
   * [Setup: Browser](/Casper-dev/casperjs/wiki/installing-for-browser-usage)
 * Getting started
