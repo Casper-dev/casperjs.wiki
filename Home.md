@@ -1,4 +1,5 @@
-// Добро пожаловать в SDK Casper API.
+Welcome to Casper API JS SDK wiki.
+
 Casper API is a decentralized storage infrastructure.
 
 This SDK allows you to store, modify, fetch and delete file on casper network.
