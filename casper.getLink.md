@@ -8,7 +8,7 @@ Creates a temporary url that can be used to access file's contents.
 
 #### Returns
 `CasperPromise` that resolves with temporary url for the file as a `String`. 
-This link can be used via http in any way you like. For example `<img src="url" />` or fetching it as a stream in nodejs.
+This link can be used via http in any way you like. For example `<img src="returned-url" />` or fetching it as a stream in nodejs.
 
 #### Example
 ```js
