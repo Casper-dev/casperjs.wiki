@@ -23,7 +23,7 @@ yarn add web3
 #### 1
 Make sure you have git, gcc and python installed
 #### 2 
-There is an issue with npm not passing sudo rights to postinstall script.
+There is an issue with npm not passing sudo rights to the postinstall script.
 Try installing using yarn.
 ```bash
 npm i -g yarn
