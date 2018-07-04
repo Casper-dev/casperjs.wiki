@@ -23,6 +23,3 @@ casper.save(file)
       .on('progress', event => console.log('save progress', event))
       .then(uuid => console.log('uploaded as', uuid)
 ```
-
-#### Caveats
-Currently upload progress is unsupported for Buffers in Nodejs
