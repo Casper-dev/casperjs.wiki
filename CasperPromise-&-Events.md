@@ -86,4 +86,3 @@ const get = async () => {
 casper.getFile(uuid).then(() => console.log('done'))
                     .on('progress', done => console.log('download progress', done))
 ```
-Currently upload progress is unsupported for Buffers in Nodejs 
