@@ -18,4 +18,4 @@ casper.getLink(uuid)
 
 See [CasperPromise & Events](/Casper-dev/casperjs/wiki/CasperPromise-&-Events) for more detailed explanation on `.on` and `CasperPromise`.
 
-https://github.com/Casper-dev/casperjs/wiki/casper.getLink
+[More examples](https://github.com/Casper-dev/casperjs/tree/master/examples/node-simple)
