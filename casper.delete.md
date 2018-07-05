@@ -16,3 +16,5 @@ casper.delete(uuid)
 ```
 
 See [CasperPromise & Events](/Casper-dev/casperjs/wiki/CasperPromise-&-Events) for more detailed explanation on `.on` and `CasperPromise`.
+
+[More examples](https://github.com/Casper-dev/casperjs/tree/master/examples/node-simple)
