@@ -19,5 +19,6 @@ casper.getFile(uuid)
       .on('progress', done => console.log('download progress', done))
       .then(data => { /* do something with the downloaded file */ })
 ```
-
 See [CasperPromise & Events](/Casper-dev/casperjs/wiki/CasperPromise-&-Events) for more detailed explanation on `.on` and `CasperPromise`.
+
+[More examples](https://github.com/Casper-dev/casperjs/tree/master/examples/node-simple)
