@@ -23,3 +23,5 @@ casper.save(file)
       .on('progress', event => console.log('save progress', event))
       .then(uuid => console.log('uploaded as', uuid)
 ```
+
+[More examples](https://github.com/Casper-dev/casperjs/tree/master/examples/node-simple)
