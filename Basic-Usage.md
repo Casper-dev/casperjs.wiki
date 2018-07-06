@@ -36,6 +36,6 @@ You'll use it to fetch, modifiy and delete the file.
 
 Then we use [`casper.getFile`](#casper.getFile) that fetches the file as [`Buffer`][node-buffer] and returns it.
 
-[playground-example]: (/Casper-dev/casperjs/wiki/examples)
+[playground-example]: (/Casper-dev/casperjs/wiki/examples/browser-playground)
 [using-promises]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises
 [node-buffer]: https://nodejs.org/docs/latest-v9.x/api/buffer.html
